@@ -1,0 +1,93 @@
+.gradient_img {
+    background: url('../public/other/home-hero-gradient.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.skill_category {
+    transition: all 0.2s ease-in-out;
+}
+
+.skill_category:hover {
+    transform: translatex(10px);
+    background-color: white;
+    color: black;
+}
+
+@media (max-width: 660px) {
+
+    .profile_headline {
+        flex-direction: column-reverse;
+    }
+
+    .profile_headline>div {
+        justify-content: center;
+    }
+
+    .profile_pic {
+        margin: 20px auto;
+    }
+
+    .resume_btn {
+        width: 90% !important;
+        margin: 20px 0px;
+    }
+    .experience_card{
+        min-width: 0 !important;
+        width: 100%;
+        margin-right: 0 !important;
+    }
+    .thumbnail{
+        display: flex;
+        align-items: center;
+    }
+    .thumbnail > img{
+        min-width: 60px !important;
+    }
+    .news_letter{
+        padding:30px !important;
+    }
+    .news_letter h3,p{
+        font-size: 23px !important;
+    }
+}
+
+
+/* @media (max-width: 1351px) {
+    
+    .news_letter > .msg_container{
+        width: 100%;
+    }
+} */
+
+/* @media (max-width: 1096px) {
+    
+    .resume_btn{
+        padding: 12px 96px;
+        margin: 20px 0px;
+    }  
+} */
+
+@media (max-width: 947px) {
+
+    .skill_row {
+        flex-direction: column;
+        margin: 10px 0px;
+    }
+}
+
+@media (max-width: 900px) {
+    .social_links {
+        display: none;
+    }
+
+    .my_icon_img {
+        top: 0.25rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .gradient_img {
+        background: none;
+    }
+}
