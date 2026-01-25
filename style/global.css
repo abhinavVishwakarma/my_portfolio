@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+    /* border:1px solid red; */
+}
+
+html,
+body {
+    height: 100%;
+    background: #000;
+    color: #fff;
+    font-size: 16px;
+    border-style: none;
+    box-sizing: border-box;
+    /* border:1px solid red; */
+}
+
+
+/*    news letter start  */
+
+.news_letter {
+    background: url('../public/other/newsletter_bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.email_wrapper {
+  display: flex;
+  align-items: center;
+  border-radius: 999px;
+  overflow: hidden;
+  padding: 4px;
+  width: fit-content;
+  /* background: linear-gradient(270deg, #aee1f9, #72c3fc, #aee1f9); */
+  background: linear-gradient(270deg, #9ee0ff, #1d7cc0, #e6f7ff);
+  background-size: 400% 400%;
+  animation: gradientBG 4s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.email_button {
+  background-color: #0d1321;
+  color: white;
+  border: none;
+  padding: 14px 72px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: 999px;
+  transition: background-color 0.3s ease;
+}
+
+.email_button:hover {
+  background-color: #1a1f2f;
+}
+
+/*    news letter end  and connect button start */
+
+.connect_btn{
+  height: 50px;
+  width: 270px;
+  border-radius:25px;
+  background: #1d7cc0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 25px auto;
+}
+
+@media (max-width: 900px) {
+    .connect_btn{
+        width: 200px;
+    }
+
+    .footer > div{
+        width: 90%;
+    }
+}

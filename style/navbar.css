@@ -1,0 +1,114 @@
+.navbar{
+  background: rgba(0,0,0,1);
+}
+
+.contact-btn {
+  background: #0e9eb4;
+  height: 35px;
+  width: 200px;
+  color: white;
+  padding: 1rem;
+  border-radius:25px;
+  font-weight: lighter;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.contact-btn:hover {
+  background: #fff;
+  color: black;
+  border:2px solid white;
+}
+
+/* ...existing code... */
+
+/* NavSlider styles */
+.navslider {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100vh;
+  width: 50%;
+  max-width: 90%;
+  background: #fff;
+  box-shadow: -8px 0 24px rgba(0,0,0,0.15);
+  transform: translateX(100%);
+  transition: transform 320ms ease;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+
+.navslider.open {
+  transform: translateX(0);
+}
+
+.navslider-header {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 48px;
+}
+
+.navslider-close {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0.25rem;
+}
+
+.navslider-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.navslider-link {
+  color: #111;
+  font-weight: 600;
+  font-size: 22px;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* overlay */
+.navslider-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0);
+  pointer-events: none;
+  transition: background 320ms ease;
+  z-index: 55;
+}
+
+.navslider-overlay.open {
+  background: rgba(0, 0, 0, 0.8);
+  pointer-events: auto;
+}
+
+@media (max-width: 1010px) {
+
+    .navbar { 
+      justify-content: space-between !important; 
+      padding: 0 30px !important;
+    }
+}
+
+@media (max-width: 682px) {
+
+    .contact-btn { 
+      display: none !important; 
+    }
+    .navigation { 
+      display: none !important; 
+    }
+    .logo { 
+      display: block !important;
+    }
+    .menu { 
+      display: block !important;
+    }
+    
+}
