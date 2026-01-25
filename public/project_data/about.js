@@ -1,54 +1,54 @@
 module.exports = {
 
     profile_header: {
-        name: "Yash Jindal",
-        position: "Backend Developer",
+        name: "Abhinav Vishwakarma",
+        position: "Android Developer",
         company: " Appsinvo Pvt Ltd",
-        profile_pic: "/Personal/profile.jpeg",
+        profile_pic: "/Personal/me.png",
         resume_link: "/Personal/my_resume.pdf",
         location: "Noida, India",
-        phone: "+91 9034468553",
-        email: "yashjindal417@gmail.com",
+        phone: "+91 8081686759",
+        email: "abhinavkvish@gmail.com",
     },
     experience: [
+        // {
+        //     position: "Android Developer",
+        //     company_name: "Byte Digital Solution",
+        //     duration: "Sep 2022 - Apr 2023",
+        //     company_logo: "/Personal/byte_logo.png"
+        // },
         {
-            position: "Full Stack Developer",
-            company_name: "Byte Digital Solution",
-            duration: "Sep 2022 - Apr 2023",
-            company_logo: "/Personal/byte_logo.png"
-        },
-        {
-            position: "Backend Developer",
+            position: "Android Developer",
             company_name: "Appsinvo Pvt Ltd, Noida",
-            duration: "Apr 2023 - Working",
+            duration: "Sep 2023 - Working",
             company_logo: "/Personal/appsinvo.gif"
         },
     ],
     skills:[
         {
             title: "Languages",
-            details: "JavaScript (ES6+), TypeScript, Java"
+            details: "Java, Kotlin"
         },
         {
             title: "Frontend",
             details: "React.js, Next.js, Redux, Tailwind CSS, HTML5, CSS3"
         },
-        {
-            title: "Backend",
-            details: "Node.js, Express.js, REST APIs"
-        },
+        // {
+        //     title: "Backend",
+        //     details: "Node.js, Express.js, REST APIs"
+        // },
         {
             title: "Database",
-            details: "MongoDB, MySQL, PostgreSQL"
+            details: "Sql Lite"
         },
         {
             title: "DevOps",
-            details: "Git & GitHub, Docker, Nginx, AWS"
+            details: "Git & GitHub, AWS"
         },
         {
             title: "Others",
-            details: "System Design Basics, Socket.io, WebSockets, Redis"
+            details: "System Design Basics, Socket.io, WebSockets, Payment Gateways"
         },
     ],
-    summary: "Dynamic Full-Stack Developer with over 2 years of hands-on experience in the MERN stack (MongoDB, Express.js, React, Node.js). Proven track record in developing and deploying innovative web applications for IT service agencies and tech startups. Expertise in both frontend and backend technologies, including HTML5, CSS3, JavaScript (ES5/ES6). Skilled in database management with MySQL and MongoDB, and knowledgeable in cloud computing with AWS. Passionate about integrating IoT solutions to enhance user experiences. Currently pursuing AWS certification to further strengthen cloud skills. Open to new opportunities and collaborations. yashjindal417@gmail.com | +91-9034468553 (Phone and WhatsApp)"
+    summary: "Results-driven Android Developer with over 2 years of hands-on experience in building scalable, secure, and user-centric mobile applications. Strong expertise in Kotlin, Jetpack Compose, Android SDK, and MVVM architecture, with a solid understanding of app lifecycle, performance optimization, and clean code principles. Proven ability to collaborate with cross-functional teams and deliver reliable applications from concept to deployment. Open to new opportunities and collaborations. abhinavkvish@gmail.com | +91-8081686759 (Phone and WhatsApp)"
 }

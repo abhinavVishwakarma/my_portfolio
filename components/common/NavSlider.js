@@ -14,7 +14,7 @@ const NavSlider = ({ isOpen, onClose }) => {
         </div>
 
         <nav className="navslider-body">
-          <Link href="/" onClick={onClose} className="navslider-link">Home</Link>
+          <Link href="/home" onClick={onClose} className="navslider-link">Home</Link>
           <Link href="/about" onClick={onClose} className="navslider-link">About</Link>
           <Link href="/work" onClick={onClose} className="navslider-link">Work</Link>
           <Link href="/contact" onClick={onClose} className="navslider-link">Contact</Link>

@@ -6,6 +6,7 @@ import 'swiper/css';
 import '../../style/project.css';
 import projects from "../../public/project_data/project";
 import Link from 'next/link';
+import { MdMargin, MdPadding } from 'react-icons/md';
 
 
 const Project = ({ is_home }) => {
@@ -32,26 +33,33 @@ const Project = ({ is_home }) => {
           <SwiperSlide>
             <div className='work_card'>
 
-              <div className='flex justify-start items-center'>
-                <div className=''>
-                  <Image 
-                    alt="company logo" 
-                    src="/Projects/rider_logo.png" 
-                    height={70} 
-                    width={70}
-                    loading="lazy"  
-                    />
+            <div className="flex justify-start items-center gap-3 mb-8 mt-6">
+
+                {/* Logo Card */}
+                <div className="">
+
+                  <Image
+                    alt="company logo"
+                    src="/Projects/bharatphotonlogo.webp"
+                    height={40}
+                    width={40}
+                    loading="lazy"
+                   className='w-full rounded-lg'
+                  />
                 </div>
 
-                <div className='flex flex-col items-start'>
-                  <span className='text-xl'>Rider Beauty Perfume</span>
-                  <p className='font-light'>Ecommerce Platform</p>
+                {/* Text */}
+                <div className="flex flex-col items-start">
+                  <span className="text-xl font-semibold">Bharat Photon Smart</span>
+                  <p className="font-light text-sm text-gray-500">
+                    Ecommerce Platform, Shoping
+                  </p>
                 </div>
               </div>
 
               <div className='w-full'>
                 <Image
-                  src="/Projects/rider_thumbnail.jpg"
+                  src="/Projects/bharat_photon_thumbnail.webp"
                   alt="app images"
                   height={300}
                   width={300}
@@ -59,7 +67,7 @@ const Project = ({ is_home }) => {
                   className='w-full rounded-lg'
                 />
               </div>
-              <div className='flex justify-end items-center'>
+              <div className='flex justify-end items-center mt-16'>
                 <Link href={`/work/rider`} className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'>View</Link>
                 <div className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'>Visit</div>
               </div>
@@ -71,25 +79,25 @@ const Project = ({ is_home }) => {
 
               <div className='flex justify-start items-center mt-6'>
                 <div className=''>
-                  <Image 
-                    alt="company logo" 
-                    src="/Projects/vmm_logo.jpg" 
-                    height={50} 
-                    width={50} 
+                  <Image
+                    alt="company logo"
+                    src="/Projects/cba_logo.webp"
+                    height={50}
+                    width={50}
                     className='rounded-lg'
                     loading="lazy"
-                     />
+                  />
                 </div>
 
                 <div className='flex flex-col items-start w-full'>
-                  <span className='text-xl ml-2'>Veer Maratha Matrimony</span>
-                  <p className='font-light ml-2'>Dating Platform</p>
+                  <span className='text-xl ml-2'>Clever Band Assist</span>
+                  <p className='font-light ml-2'>Music, Band</p>
                 </div>
               </div>
 
               <div className='w-full mt-6'>
                 <Image
-                  src="/Projects/vmm_thumbnail.png"
+                  src="/Projects/cba_thumbnail.webp"
                   alt="app images"
                   height={400}
                   width={400}
@@ -108,26 +116,26 @@ const Project = ({ is_home }) => {
           <SwiperSlide>
             <div className='work_card'>
 
-              <div className='flex justify-start items-center'>
+              <div className='flex justify-start items-center mt-6'>
                 <div className=''>
-                  <Image 
-                    alt="company logo" 
-                    src="/Projects/kisani_logo.png" 
-                    height={50} 
+                  <Image
+                    alt="company logo"
+                    src="/Projects/VRecruiteAI_logo.webp"
+                    height={50}
                     width={50}
-                    loading="lazy" 
+                    loading="lazy"
                     className='rounded-lg' />
                 </div>
 
                 <div className='flex flex-col items-start w-full'>
-                  <span className='text-xl ml-2'>Kisani Urjaa</span>
-                  <p className='font-light ml-2'>Management Process</p>
+                  <span className='text-xl ml-2'>VRecruitAI</span>
+                  <p className='font-light ml-2'>Health & Fitness</p>
                 </div>
               </div>
 
-              <div className='w-full mt-4'>
+              <div className='w-full mt-6'>
                 <Image
-                  src="/Projects/kisani_thumbnail.jpg"
+                  src="/Projects/VRecruit_thumbnail.webp"
                   alt="app images"
                   height={400}
                   width={400}
@@ -136,7 +144,7 @@ const Project = ({ is_home }) => {
                 />
               </div>
 
-              <div className='flex justify-end items-center'>
+              <div className='flex justify-end items-center mt-16'>
                 <Link href={`/work/kisani`} className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'>View</Link>
                 <div className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'>Visit</div>
               </div>
@@ -146,26 +154,26 @@ const Project = ({ is_home }) => {
           <SwiperSlide>
             <div className='work_card'>
 
-              <div className='flex justify-start items-center'>
+              <div className='flex justify-start items-center mt-6'>
                 <div className=''>
-                  <Image 
-                  alt="company logo" 
-                  src="/Projects/yalla_logo.png" 
-                  height={50} 
-                  width={50} 
-                  loading="lazy"
-                  className='rounded-lg' />
+                  <Image
+                    alt="company logo"
+                    src="/Projects/rider_logo.png"
+                    height={50}
+                    width={50}
+                    loading="lazy"
+                    className='rounded-lg' />
                 </div>
 
                 <div className='flex flex-col items-start w-full'>
-                  <span className='text-xl ml-2'>Yalla Seva Application</span>
-                  <p className='font-light ml-2'>Nearby Service</p>
+                  <span className='text-xl ml-2'>Rider</span>
+                  <p className='font-light ml-2'>E-Commerce</p>
                 </div>
               </div>
 
-              <div className='w-full mt-4'>
+              <div className='w-full mt-6'>
                 <Image
-                  src="/Projects/yalla_thumbnail.png"
+                  src="/Projects/rider_thumbnail_two.webp"
                   alt="app images"
                   height={400}
                   width={400}
@@ -174,7 +182,7 @@ const Project = ({ is_home }) => {
                 />
               </div>
 
-              <div className='flex justify-end items-center mt-4'>
+              <div className='flex justify-end items-center mt-16'>
                 <Link href={`/work/ezeenow`} className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button transition-all'>View</Link>
                 <div className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button transition-all'>Visit</div>
               </div>
@@ -186,14 +194,14 @@ const Project = ({ is_home }) => {
 
               <div className='flex justify-start items-center mt-4'>
                 <div className=''>
-                  <Image 
-                    alt="company logo" 
-                    src="/Projects/civilia_logo.png" 
-                    height={50} 
-                    width={50} 
+                  <Image
+                    alt="company logo"
+                    src="/Projects/civilia_logo.png"
+                    height={50}
+                    width={50}
                     className='rounded-lg'
                     loading="lazy"
-                     />
+                  />
                 </div>
 
                 <div className='flex flex-col items-start w-full'>
@@ -230,13 +238,13 @@ const Project = ({ is_home }) => {
 
               <div className='info flex justify-start items-center mt-4'>
                 <div className=''>
-                  <Image 
-                  alt="company logo" 
-                  src={item.logo_img} 
-                  height={50} 
-                  width={50} 
-                  className='rounded-lg' 
-                  loading="lazy" 
+                  <Image
+                    alt="company logo"
+                    src={item.logo_img}
+                    height={50}
+                    width={50}
+                    className='rounded-lg'
+                    loading="lazy"
                   />
                 </div>
 

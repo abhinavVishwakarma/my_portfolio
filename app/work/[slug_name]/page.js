@@ -39,7 +39,7 @@ const page = ({ params }) => {
                 </div>
                 <div className="w-11/12 mx-auto p-5 my-5">
                     <h3 className="font-semibold text-3xl mb-4">Project Summary</h3>
-                    <p className="text-2xl">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+                    <p className="text-2xl">{project.discription}</p>
                 </div>
                 <div className="w-11/12 mx-auto p-5 my-5">
                     <h3 className="text-2xl font-semibold mb-2">Included Features</h3>
@@ -57,11 +57,11 @@ const page = ({ params }) => {
 
                     <h3 className="text-2xl font-semibold mb-2 mt-10">Tools & Skills</h3>
                     <ul className="text-lg list-disc list-inside space-y-1">
-                        <li>Skills              :- Node.js, Express</li>
-                        <li>Databse             :- MongoDB</li>
-                        <li>Server clound       :- {`AWS (EC2, S3 Bucket, ..etc)`}</li>
+                        <li>Language            :- Kotlin, xml</li>
+                        <li>API                 :- Retrofit</li>
+                        <li>Push Notification   :- Firebase</li>
                         <li>Version controlling :- Git, BitBucket </li>
-                        <li>Tools               :- Postman</li>
+                        <li>Tools               :- Android Studio</li>
                     </ul>
 
                 </div>
