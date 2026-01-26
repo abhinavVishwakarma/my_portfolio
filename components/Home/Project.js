@@ -1,26 +1,39 @@
 'use client'
-import React from 'react';
+import React, { useState, useEffect } from 'react'
 import Image from 'next/image'
-import { Swiper, SwiperSlide } from 'swiper/react';
-import 'swiper/css';
-import '../../style/project.css';
-import projects from "../../public/project_data/project";
-import Link from 'next/link';
-import { MdMargin, MdPadding } from 'react-icons/md';
+import Link from 'next/link'
+import { useRouter, usePathname } from 'next/navigation'
+import { Swiper, SwiperSlide } from 'swiper/react'
+import 'swiper/css'
+import '../../style/project.css'
+import projects from '../../public/project_data/project'
 
 
 const Project = ({ is_home }) => {
+  const [loading, setLoading] = useState(false)
+  const pathname = usePathname()
+
+  useEffect(() => {
+    setLoading(false)
+  }, [pathname])
+
+  const Loader = () => (
+    <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/60">
+      <div className="h-12 w-12 animate-spin rounded-full border-4 border-white border-t-transparent"></div>
+    </div>
+  )
+
 
   return (
+
     <div className={`project_text h-auto w-full text-center block ${is_home != 1 ? "pt-32" : ""}`}>
       <h3 className='text-5xl font-bold mb-10'>Check out my latest work</h3>
       <p className='w-1/2 m-auto text-xl mb-20'>My goal is to create effective digital experiences that make people’s lives easier and better. I hope my work is a reflection of this.</p>
 
       <div className={`${is_home == 1 ? "block" : "hidden"} mb-60`}>
         <Swiper
-          slidesPerView={4}
           autoplay={true}
-          spaceBetween={20}
+          slidesPerView={5}
           className="projects-swiper"
           breakpoints={{
             0: { slidesPerView: 1, },
@@ -33,7 +46,7 @@ const Project = ({ is_home }) => {
           <SwiperSlide>
             <div className='work_card'>
 
-            <div className="flex justify-start items-center gap-3 mb-8 mt-6">
+              <div className="flex justify-start items-center gap-3 mb-8 mt-6">
 
                 {/* Logo Card */}
                 <div className="">
@@ -44,7 +57,7 @@ const Project = ({ is_home }) => {
                     height={40}
                     width={40}
                     loading="lazy"
-                   className='w-full rounded-lg'
+                    className='w-full rounded-lg'
                   />
                 </div>
 
@@ -68,8 +81,9 @@ const Project = ({ is_home }) => {
                 />
               </div>
               <div className='flex justify-end items-center mt-16'>
-                <Link href={`/work/rider`} className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'>View</Link>
-                <div className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'>Visit</div>
+                <Link href={`/work/bharat_photon`} className={'h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'} onClick={() => setLoading(true)}>View </Link>
+                <Link href={`https://play.google.com/store/apps/details?id=com.app.bharatphoton&pcampaignid=web_share`} className={'h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'} onClick={() => setLoading(true)}>Visit</Link>
+
               </div>
             </div>
           </SwiperSlide>
@@ -107,8 +121,8 @@ const Project = ({ is_home }) => {
               </div>
 
               <div className='flex justify-end items-center mt-16'>
-                <Link href={`/work/vmm`} className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'>View</Link>
-                <div className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'>Visit</div>
+                <Link href={`/work/CBA`} className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'>View</Link>
+                <Link href={`https://play.google.com/store/apps/details?id=de.cleverbandassist.app&pcampaignid=web_share`} className={'h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'} onClick={() => setLoading(true)}>Visit</Link>
               </div>
             </div>
           </SwiperSlide>
@@ -145,8 +159,8 @@ const Project = ({ is_home }) => {
               </div>
 
               <div className='flex justify-end items-center mt-16'>
-                <Link href={`/work/kisani`} className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'>View</Link>
-                <div className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'>Visit</div>
+                <Link href={`/work/VRecruit_AI`} className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'>View</Link>
+                <Link href={`https://play.google.com/store/apps/details?id=app.vRecruit&pcampaignid=web_share`} className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'>Visit</Link>
               </div>
             </div>
           </SwiperSlide>
@@ -183,8 +197,8 @@ const Project = ({ is_home }) => {
               </div>
 
               <div className='flex justify-end items-center mt-16'>
-                <Link href={`/work/ezeenow`} className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button transition-all'>View</Link>
-                <div className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button transition-all'>Visit</div>
+                <Link href={`/work/rider`} className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button transition-all'>View</Link>
+                <Link href={`https://play.google.com/store/apps/details?id=app.riders&pcampaignid=web_share`} className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button transition-all'>Visit</Link>
               </div>
             </div>
           </SwiperSlide>
@@ -196,7 +210,7 @@ const Project = ({ is_home }) => {
                 <div className=''>
                   <Image
                     alt="company logo"
-                    src="/Projects/civilia_logo.png"
+                    src={projects.logo_img}
                     height={50}
                     width={50}
                     className='rounded-lg'
@@ -210,7 +224,7 @@ const Project = ({ is_home }) => {
                 </div>
               </div>
 
-              <div className='w-full mt-4 mb-20'>
+              <div className='w-full mt-4 mb-12'>
                 <Image
                   src="/Projects/civilia_thumbnail.png"
                   alt="app images"
@@ -230,13 +244,16 @@ const Project = ({ is_home }) => {
         </Swiper>
       </div>
 
+
+      {/* // For work project list  */}
+
       <div className={`work_showcase w-full flex justify-center items-start flex-wrap ${is_home == 1 ? "hidden" : ""}`}>
 
         {projects.map((item, index) => {
           return (
             <div key={index} className='work_card'>
 
-              <div className='info flex justify-start items-center mt-4'>
+              <div className='info flex justify-start items-center mt-6'>
                 <div className=''>
                   <Image
                     alt="company logo"
@@ -254,7 +271,7 @@ const Project = ({ is_home }) => {
                 </div>
               </div>
 
-              <div className='banner w-full'>
+              <div className='banner w-full mt-8'>
                 <Image
                   src={item.thumbnail}
                   alt="app images"
@@ -265,11 +282,13 @@ const Project = ({ is_home }) => {
                 />
               </div>
 
-              <div className='bottom_btn flex justify-end items-center'>
+              <div className='bottom_btn flex justify-end items-center mt-16'>
                 <Link href={`/work/${item.slug_name}`}>
                   <div className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'>View</div>
                 </Link>
-                <div className={`h-8 w-20 bg-white text-black rounded-md m-2 p-1 button ${item.vist_status}`}>Visit</div>
+                <Link href={item.vist_status}>
+                  <div className='h-8 w-20 bg-white text-black rounded-md m-2 p-1 button'>Visit</div>
+                </Link>
               </div>
 
             </div>

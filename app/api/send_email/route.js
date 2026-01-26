@@ -9,9 +9,9 @@ export async function POST(req) {
     const { full_name, email, phone_no, message } = await req.json();
 
     const payload = {
-      sender: { email: process.env.SENDER_EMAIL, name: "yash_portfolio" },
+      sender: { email: process.env.SENDER_EMAIL, name: "abhinav_portfolio" },
       to: [{ email: "abhinavkvish@gmail.com" }],
-      subject: "From Yash Portfolio: " + full_name,
+      subject: "From Abhinav Portfolio: " + full_name,
       htmlContent: `<pre>
 Name: ${full_name}
 Email: ${email}
