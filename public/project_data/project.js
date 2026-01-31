@@ -1,6 +1,3 @@
-const { Feature } = require("framer-motion");
-const { list } = require("postcss");
-
 module.exports = [
     {
         title:"Rider Beauty Perfume",

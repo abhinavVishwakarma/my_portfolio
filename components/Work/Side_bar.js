@@ -29,9 +29,9 @@ const Side_bar = ({ data }) => {
             <Link href={`/work/${data.slug_name}`}>
                 <span className='bg-[#FFFFFF] text-black px-10 py-2 rounded-lg mt-4 inline-block'>View</span>
             </Link>
-            {/* <Link href={data.vist_status}>
+            <Link href={data.vist_status}>
                 <span className='bg-[#FFFFFF] text-black px-10 py-2  ms-4 mt-4 inline-block rounded-lg'>Visit</span>
-            </Link> */}
+            </Link>
         </div>
     )
 };

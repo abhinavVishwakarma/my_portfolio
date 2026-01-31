@@ -18,7 +18,8 @@
     "react-intersection-observer": "^9.16.0",
     "react-super-responsive-table": "^6.0.2",
     "slick-carousel": "^1.8.1",
-    "swiper": "^11.2.10"
+    "swiper": "^11.2.10",
+    "vercel": "^50.9.6"
   },
   "devDependencies": {
     "postcss": "^8",

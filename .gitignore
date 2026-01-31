@@ -48,3 +48,4 @@ coverage/
 # Optional: Storybook build outputs
 out-storybook/
 .env
+.vercel
