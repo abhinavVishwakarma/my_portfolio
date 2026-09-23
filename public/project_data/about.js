@@ -3,25 +3,25 @@ module.exports = {
     profile_header: {
         name: "Abhinav Vishwakarma",
         position: "Android Developer",
-        company: " Appsinvo Pvt Ltd",
+        company: " Elgoss Pvt Ltd",
         profile_pic: "/Personal/me.png",
         resume_link: "/Personal/my_resume.pdf",
-        location: "Noida, India",
+        location: "Varanasi, India",
         phone: "+91 8081686759",
         email: "abhinavkvish@gmail.com",
     },
     experience: [
         // {
-        //     position: "Android Developer",
+        //     position: "Android Developer",Firebase
         //     company_name: "Byte Digital Solution",
         //     duration: "Sep 2022 - Apr 2023",
         //     company_logo: "/Personal/byte_logo.png"
         // },
         {
             position: "Android Developer",
-            company_name: "Appsinvo Pvt Ltd, Noida",
+            company_name: "Elgoss Pvt Ltd, Varanasi",
             duration: "Sep 2023 - Working",
-            company_logo: "/Personal/appsinvo.gif"
+            company_logo: "/Personal/elgoss.jpg"
         },
     ],
     skills:[
@@ -30,25 +30,26 @@ module.exports = {
             details: "Java, Kotlin"
         },
         {
-            title: "Frontend",
-            details: "React.js, Next.js, Redux, Tailwind CSS, HTML5, CSS3"
-        },
-        // {
-        //     title: "Backend",
-        //     details: "Node.js, Express.js, REST APIs"
-        // },
-        {
-            title: "Database",
-            details: "Sql Lite"
+            title: "Development",
+            details: "jetpack Compose, MVVM, Clean Architecture, Coroutines, Navigation Component, Android SDK"
         },
         {
-            title: "DevOps",
-            details: "Git & GitHub, AWS"
+            title: "API and Networking",
+            details: "Retrofit, REST APIs, WebSocket, API Integration, Push Notifications"
         },
         {
-            title: "Others",
-            details: "System Design Basics, Socket.io, WebSockets, Payment Gateways"
+            title: "Firebase",
+            details: "Firebase Crashlytics, Firebase Cloud Messaging (FCM), Firebase Analytics, Firebase Authentication"
         },
+        {
+            title: "Payment and Third-Party Integrations",
+            details: "Checkout.com, Razorpay, IDWise SDK, Google Maps, Google Places Api, Agora"
+        },
+        {
+            title: "Developement Tools",
+            details: "Git, GitHub, Bitbucket, Agile/Scrum"
+        },
+
     ],
-    summary: "Results-driven Android Developer with over 2 years of hands-on experience in building scalable, secure, and user-centric mobile applications. Strong expertise in Kotlin, Jetpack Compose, Android SDK, and MVVM architecture, with a solid understanding of app lifecycle, performance optimization, and clean code principles. Proven ability to collaborate with cross-functional teams and deliver reliable applications from concept to deployment. Open to new opportunities and collaborations. abhinavkvish@gmail.com | +91-8081686759 (Phone and WhatsApp)"
+    summary: "Results-driven Android Developer with over 3+ years of hands-on experience in building scalable, secure, and user-centric mobile applications. Strong expertise in Kotlin, Jetpack Compose, Android SDK, and MVVM architecture, with a solid understanding of app lifecycle, performance optimization, and clean code principles. Proven ability to collaborate with cross-functional teams and deliver reliable applications from concept to deployment. Open to new opportunities and collaborations. abhinavkvish@gmail.com | +91-8081686759 (Phone and WhatsApp)"
 }

@@ -42,7 +42,7 @@ const Hero_section = () => {
                         loading="lazy" 
                         className='mr-2' 
                     />
-                    <span>2+ Year Experience</span>
+                    <span>3+ Year Experience</span>
                 </motion.div>
 
                 <motion.div
@@ -93,7 +93,7 @@ const Hero_section = () => {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8, delay: 0.9 }}
                 >
-                    Experienced in Android Develment
+                    Experienced in Android Development
                 </motion.p>
 
 
