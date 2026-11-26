@@ -37,4 +37,3 @@ const Side_bar = ({ data }) => {
 };
 
 export default Side_bar;
-

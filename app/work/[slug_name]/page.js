@@ -7,7 +7,7 @@ import Side_bar from "@/components/Work/Side_bar";
 
 
 const page = ({ params }) => {
-    const project = projects.find((p) => p.slug_name == params.slug_name);
+    const project = projects.find((p) => p.slug_name === params.slug_name);
     return (
 
         <div className="h-auto w-full pt-20 flex">
