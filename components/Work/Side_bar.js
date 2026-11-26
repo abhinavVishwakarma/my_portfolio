@@ -22,6 +22,7 @@ const Side_bar = ({ data }) => {
                     <span>{data.platform_type}</span>
                 </div>
             </div>
+<<<<<<< HEAD
             <p className="mt-6 line-clamp-3">
                 {data.discription}
             </p>
@@ -31,9 +32,18 @@ const Side_bar = ({ data }) => {
             </Link>
             <Link href={data.vist_status}>
                 <span className='bg-[#FFFFFF] text-black px-10 py-2  ms-4 mt-4 inline-block rounded-lg'>Visit</span>
+=======
+            <p className='mt-6'>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s</p>
+            <Link href={`/work/${data.slug_name}`}>
+                <span className='bg-[#39ddf9] text-black px-10 py-2 rounded-sm mt-4 inline-block'>View</span>
+>>>>>>> origin/master
             </Link>
         </div>
     )
 };
 
 export default Side_bar;
+<<<<<<< HEAD
+=======
+
+>>>>>>> origin/master

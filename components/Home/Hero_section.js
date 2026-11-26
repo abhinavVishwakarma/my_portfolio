@@ -93,7 +93,11 @@ const Hero_section = () => {
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.8, delay: 0.9 }}
                 >
+<<<<<<< HEAD
                     Experienced in Android Develment
+=======
+                    Experienced in Android Development
+>>>>>>> origin/master
                 </motion.p>
 
 
