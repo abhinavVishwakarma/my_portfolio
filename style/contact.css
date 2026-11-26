@@ -1,0 +1,93 @@
+summary {
+  cursor: pointer;
+  font-size: 17px;
+  font-weight: 500;
+  color: #39ddf9;
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+details {
+  transition: all 0.3s ease;
+}
+
+details[open] {
+  border-color: #39ddf9;
+}
+
+label {
+  display: block;
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.3s ease;
+  color: white;
+  background: transparent;
+}
+
+input:focus,
+textarea:focus {
+  border: 1px solid #39ddf9;
+}
+
+textarea {
+  resize: none;
+  height: 120px;
+}
+
+button {
+  background: linear-gradient(135deg, #6a11cb 0%, #39ddf9 100%);
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #2575fc 0%, #6a11cb 100%);
+}
+
+.faq_container>h2 {
+  border-left: 5px solid #39ddf9;
+  padding-left: 10px;
+  color: #c1c1c1;
+}
+
+.contact_container>h2 {
+  border-left: 5px solid #39ddf9;
+  padding-left: 10px;
+  color: #c1c1c1;
+}
+
+.contact_parent_container {
+  background: url('../public/other/home-hero-gradient.svg');
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+@media (max-width: 922px) {
+  .contact_container { order: -1;
+  width: 90%;
+  margin: auto;
+  }
+  .faq_container     { order: 0; 
+  width: 90%;
+  margin: auto;
+  }
+}
