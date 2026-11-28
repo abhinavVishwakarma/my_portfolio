@@ -28,20 +28,12 @@ const page = ({ params }) => {
                         <div className="ml-8 mt-5">
                             <h3 className="text-2xl">{project.title}</h3>
                             <p className="text-2xl">{project.platform_type}</p>
-<<<<<<< HEAD
                             <span className="text-xl mt-5 inline-block">{project.from}</span>
-=======
-                            <span className="text-xl mt-5 inline-block">05/2023 - 2024</span>
->>>>>>> origin/master
                         </div>
 
                     </div>
 
-<<<<<<< HEAD
                     <Link href={project.vist_status} className={'bg-[#FFFFFF] text-black px-12 py-2 rounded-lg mt-4 inline-block'}>
-=======
-                    <Link href='/' className={`${project.vist_status == "" ? "visit_btn" : project.vist_status}`}>
->>>>>>> origin/master
                         Visit <FaArrowUpRightFromSquare className="ml-3" />
                     </Link>
                 </div>
@@ -79,11 +71,7 @@ const page = ({ params }) => {
                 </div>
             </div>
             <div className="project_scroll w-1/4 h-screen border-white border-l overflow-y-auto fixed right-0">
-<<<<<<< HEAD
-                {projects.map((item, index) => { return (<Side_bar data={item} key={index}  />) })}
-=======
                 {projects.map((item, index) => { return (<Side_bar data={item} key={index} />) })}
->>>>>>> origin/master
             </div>
         </div>
     )

@@ -1,5 +1,4 @@
 module.exports = [
-<<<<<<< HEAD
       {
         title:"Property Finder",
         platform_type:"Real Estate",
@@ -11,8 +10,6 @@ module.exports = [
         vist_status:"",
         slug_name:"propertyfinder"
     },
-=======
->>>>>>> origin/master
     {
         title:"Rider Beauty Perfume",
         platform_type:"Ecommerce Platform",
@@ -26,22 +23,15 @@ module.exports = [
     },
     {
         title:"Bharat Photon Smart",
-<<<<<<< HEAD
         platform_type:"E-Commerce Application",
-=======
         platform_type:"Sensor Tap Shoping Application",
->>>>>>> origin/master
         logo_img: "/Projects/bharatphotonlogo.webp",
         thumbnail:"/Projects/bharat_photon_thumbnail.webp",
         thumbnail_height:400,
         thumbnail_width:400,
         discription : "Bharat Photon Smart App – your all-in-one platform for managing and optimizing smart washroom products with intelligence, ease, and convenience. Built for modern homes, businesses, and institutions, the app transforms traditional restrooms into efficient, sensor-powered spaces that prioritize hygiene, sustainability, and cost-effectiveness.Why Choose Bharat Photon Smart App?Bharat Photon has been a pioneer in sensor-based washroom automation for over four decades. With our Smart App, we extend that legacy into the digital world, empowering you to manage your automation devices anytime, anywhere. Whether you’re a facility manager, business owner, or homeowner, this app ensures you're in control.",
         vist_status:"",
-<<<<<<< HEAD
         slug_name:"bharat_photon"
-=======
-        slug_name:"farm_to_family"
->>>>>>> origin/master
     },
     {
         title:"Clever Band Assist",
@@ -52,11 +42,7 @@ module.exports = [
         thumbnail_width:400,
         discription : "Clever BandAssist is your operational tool for setlists, contacts, and GEMA (German performing rights society) processing. Organize your tour operations more efficiently: Create setlists in seconds, manage your promoter contacts centrally, and export all data in the perfect format for GEMA reports and on-stage use.With the Premium model, you can also have your royalty payments checked on a concert-by-concert basis – including structured reporting for potential disputes.",
         vist_status:"",
-<<<<<<< HEAD
         slug_name:"CBA"
-=======
-        slug_name:"uttaranand"
->>>>>>> origin/master
     },
     {
         title:"VRecruitAI",
@@ -67,11 +53,7 @@ module.exports = [
         thumbnail_width:400,
         discription : "VRecruit is an AI-powered staffing platform that helps organizations in healthcare, engineering, legal, hospitality, and beyond connect with skilled shift workers and permanent staff. Businesses can post openings instantly, and professionals can accept jobs in real time—making workforce management faster, smarter, and more flexible",
         vist_status:"",
-<<<<<<< HEAD
         slug_name:"VRecruit_AI"
-=======
-        slug_name:"kisani"
->>>>>>> origin/master
     },
     // {
     //     title:"Yalla Seva Application",
