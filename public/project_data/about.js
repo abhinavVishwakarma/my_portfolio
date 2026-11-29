@@ -5,7 +5,7 @@ module.exports = {
         position: "Android Developer",
         company: " Elgoss Pvt Ltd",
         profile_pic: "/Personal/me.png",
-        resume_link: "/Personal/my_resume.pdf",
+        resume_link: "/Personal/Abhinav_Vishwakarma_Android_Developer.pdf",
         location: "Varanasi, India",
         phone: "+91 8081686759",
         email: "abhinavkvish@gmail.com",

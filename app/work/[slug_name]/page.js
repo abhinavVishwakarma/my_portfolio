@@ -71,7 +71,7 @@ const page = ({ params }) => {
                 </div>
             </div>
             <div className="project_scroll w-1/4 h-screen border-white border-l overflow-y-auto fixed right-0">
-                {projects.map((item, index) => { return (<Side_bar data={item} key={index} />) })}
+                {projects.map((item, index) => { return (<Side_bar data={item} key={index}  />) })}
             </div>
         </div>
     )
